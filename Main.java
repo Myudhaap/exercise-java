@@ -5,9 +5,9 @@ public class Main {
         System.out.println("====================================");
         System.out.println("=            Exercise 1            =");
         System.out.println("====================================");
-        System.out.println("We Always Maker: " + Exercise1.run("We Always Maker"));
-        System.out.println("We Always Maker: " + Exercise1.run("Coding is fun"));
-        System.out.println("We Always Maker: " + Exercise1.run(""));
+        System.out.println("'We Always Maker': " + Exercise1.run("We Always Maker"));
+        System.out.println("'Coding is fun': " + Exercise1.run("Coding is fun"));
+        System.out.println("'': " + Exercise1.run(""));
         System.out.println("====================================");
 
         System.out.println();
